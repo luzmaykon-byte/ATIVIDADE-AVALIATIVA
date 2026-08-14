@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Preservando a Nossa Água</title>
+
+   <style>
+       header {
+           background-color: #0077b6; /* Azul mais aquático */
+           color: white;
+           text-align: center;
+           max-width: 800px;
+           margin: 0 auto;
+           border: 5px solid #03045e;
+           padding: 16px;
+       }
+
+       main {
+           background-color: #f0f8ff; /* Fundo azul bem claro */
+           color: #03045e;
+           max-width: 800px;
+           margin: 0 auto;
+           padding: 16px;
+       }
+
+       article {
+           display: flex;
+           margin-bottom: 20px;
+           border: 2px solid #90e0ef;
+           padding: 10px;
+           background-color: #ffffff;
+       }
+
+       img {
+           width: 200px;
+           height: 200px;
+           object-fit: cover; /* Melhora o encaixe das fotos */
+       }
+
+       .autor {
+           font-weight: bold;
+           color: #0096c7;
+       }
+
+       button {
+           width: 80px;
+           height: 40px;
+           border: 1px solid #03045e;
+           background-color: #caf0f8;
+           cursor: pointer;
+           font-size: 16px;
+       }
+       
+       button:hover {
+           background-color: #90e0ef;
+       }
+   </style>
+</head>
+
+<body>
+
+   <header>
+       <h1>Preservando a Nossa Água</h1>
+       <p>Cada gota conta para o futuro do planeta!</p>
+   </header>
+
+   <main>
+
+       <article>
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnD6myiiJGbX-PGJ0qY2lphwRtd9RJoy0eP-oPfTfIRFe59g6P7X55Kdw&s=10" alt="Gota de água caindo">
+           <div>
+               <h2>A importância da água</h2>
+               <p class="autor">Por: Maykon</p>
+               <p>A água é essencial para a sobrevivência de todos os seres vivos da Terra.</p>
+               <button>💧<span>0</span></button>
+               <button>💙<span>0</span></button>
+           </div>
+       </article>
+
+       <article>
+           <img src="https://pensamentoverde.com.br/wp-content/uploads/2013/04/mangueira.jpg" alt="Oceano limpo">
+           <div>
+               <h2>Evite o desperdício</h2>
+               <p class="autor">Por: Maykon</p>
+               <p>Fechar a torneira enquanto escova os dentes economiza muitos litros.</p>
+               <button>💧<span>0</span></button>
+               <button>💙<span>0</span></button>
+           </div>
+       </article>
+
+       <article>
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDdMlwih-2hZh8PEN79OHhJsxzgUY9XXph-FI4APqNYEbzXvWroORn-SA&s=10" alt="Rio correndo na floresta">
+           <div>
+               <h2>Proteja os nossos rios</h2>
+               <p class="autor">Por: Maykon</p>
+               <p>Não descarte lixo ou óleo de cozinha na pia para não poluir os mananciais.</p>
+               <button>💧<span>0</span></button>
+               <button>💙<span>0</span></button>
+           </div>
+       </article>
+
+       <article>
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5qS8so9LKwTHLTYWbOP6OHYd-GfXwbpsdbQGYDCO00A&s=10" alt="Chuva caindo nas folhas">
+           <div>
+               <h2>Captação da chuva</h2>
+               <p class="autor">Por: Maykon</p>
+               <p>Reutilizar a água da chuva é ótimo para lavar quintais e regar plantas.</p>
+               <button>💧<span>0</span></button>
+               <button>💙<span>0</span></button>
+           </div>
+       </article>
+
+       <article>
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2tZjOGCv0uF2mVkHyUDHrTvyU9VzbzyXvFPW7JQiT8g&s=10" alt="Criança bebendo água">
+           <div>
+               <h2>Água potável e saúde</h2>
+               <p class="autor">Por: Maykon</p>
+               <p>O acesso à água limpa previne doenças e garante uma vida saudável.</p>
+               <button>💧<span>0</span></button>
+               <button>💙<span>0</span></button>
+           </div>
+       </article>
+
+       <article>
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRetrqTA_DIeVFRBTuEYn2yD3yypRXBZgcNnpx3NzuyEHCVsEugxuJx2tBL&s=10" alt="Nascer do sol no mar">
+           <div>
+               <h2>Gota a gota mudamos o mundo</h2>
+               <p class="autor">Por: Maykon</p>
+               <p>Pequenas mudanças na rotina evitam a crise hídrica no futuro.</p>
+               <button>💧<span>0</span></button>
+               <button>💙<span>0</span></button>
+           </div>
+       </article>
+
+   </main>
+
+   <script>
+       const botoes = document.querySelectorAll("button");
+
+       botoes.forEach(function (botao) {
+           let curtiu = false;
+
+           botao.addEventListener("click", botaoClicado);
+
+           function botaoClicado() {
+               console.log("fui clicado");
+               let texto = botao.querySelector("span");
+
+               if (curtiu === false) {
+                   texto.textContent++;
+                   curtiu = true;
+               } else {
+                   texto.textContent--;
+                   curtiu = false;
+               }
+           }
+       });
+   </script>
+
+</body>
+</html>
